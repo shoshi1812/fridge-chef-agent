@@ -1,7 +1,10 @@
 langgraph>=1.0
 langchain-core>=1.0
 langchain-google-genai>=4.0
+langchain-groq>=1.0
+langchain-openai>=1.0
 langsmith>=0.4
 streamlit>=1.40
 python-dotenv>=1.0
+truststore>=0.10
 pytest>=8.0
